@@ -56,6 +56,38 @@ body {
     margin: 0 auto;
 }
 
+.hero-cta {
+    margin-top: 2.5rem;
+}
+
+.cta-button {
+    display: inline-block;
+    background-color: white;
+    color: var(--primary-color);
+    padding: 1rem 2.5rem;
+    font-size: 1.2rem;
+    font-weight: 700;
+    border-radius: 50px;
+    text-decoration: none;
+    box-shadow: 0 8px 25px rgba(0,0,0,0.2);
+    transition: transform 0.3s ease, box-shadow 0.3s ease;
+}
+
+.cta-button:hover {
+    transform: translateY(-3px);
+    box-shadow: 0 12px 35px rgba(0,0,0,0.3);
+}
+
+.cta-button:active {
+    transform: translateY(-1px);
+}
+
+.cta-subtext {
+    margin-top: 1rem;
+    font-size: 0.95rem;
+    opacity: 0.9;
+}
+
 /* Instructor Section */
 .instructor {
     padding: 60px 20px;
@@ -191,6 +223,174 @@ body {
 .why-item p {
     font-size: 1.1rem;
     color: var(--text-color);
+}
+
+/* Pricing Section */
+.pricing {
+    padding: 60px 20px;
+    background-color: var(--bg-light);
+}
+
+.pricing h2 {
+    text-align: center;
+    font-size: 2.5rem;
+    margin-bottom: 3rem;
+    color: var(--secondary-color);
+}
+
+.pricing-card {
+    max-width: 700px;
+    margin: 0 auto;
+    background: white;
+    border-radius: 16px;
+    padding: 3rem;
+    box-shadow: 0 10px 40px rgba(0,0,0,0.1);
+    border: 2px solid var(--border-color);
+}
+
+.duration {
+    text-align: center;
+    margin-bottom: 2rem;
+    padding-bottom: 2rem;
+    border-bottom: 2px solid var(--border-color);
+}
+
+.duration h3 {
+    font-size: 1.8rem;
+    color: var(--primary-color);
+    margin-bottom: 0.5rem;
+}
+
+.duration p {
+    color: var(--text-light);
+    font-size: 1rem;
+}
+
+.price-container {
+    display: flex;
+    justify-content: space-around;
+    align-items: center;
+    margin-bottom: 2rem;
+    flex-wrap: wrap;
+    gap: 2rem;
+}
+
+.original-price {
+    text-align: center;
+    opacity: 0.7;
+}
+
+.original-price .label {
+    display: block;
+    font-size: 0.9rem;
+    color: var(--text-light);
+    margin-bottom: 0.5rem;
+}
+
+.original-price .amount {
+    display: block;
+    font-size: 1.5rem;
+    color: var(--text-color);
+    text-decoration: line-through;
+}
+
+.current-price {
+    text-align: center;
+}
+
+.current-price .label {
+    display: block;
+    font-size: 1rem;
+    color: var(--accent-color);
+    font-weight: 600;
+    margin-bottom: 0.5rem;
+}
+
+.current-price .amount {
+    display: block;
+    font-size: 3rem;
+    font-weight: 700;
+    color: var(--primary-color);
+    line-height: 1;
+    margin-bottom: 0.5rem;
+}
+
+.current-price .savings {
+    display: inline-block;
+    background: #d1fae5;
+    color: #065f46;
+    padding: 0.3rem 0.8rem;
+    border-radius: 20px;
+    font-size: 0.9rem;
+    font-weight: 600;
+}
+
+.offer-badge {
+    text-align: center;
+    margin-bottom: 2rem;
+}
+
+.urgency {
+    display: inline-block;
+    background: linear-gradient(135deg, #ff6b6b 0%, #ee5a6f 100%);
+    color: white;
+    padding: 0.8rem 1.5rem;
+    border-radius: 25px;
+    font-weight: 600;
+    font-size: 1rem;
+    box-shadow: 0 4px 15px rgba(238, 90, 111, 0.3);
+    animation: pulse 2s ease-in-out infinite;
+    text-decoration: none;
+    cursor: pointer;
+    transition: transform 0.2s ease, box-shadow 0.2s ease;
+}
+
+.urgency:hover {
+    transform: scale(1.03);
+    box-shadow: 0 6px 20px rgba(238, 90, 111, 0.4);
+}
+
+@keyframes pulse {
+    0%, 100% {
+        transform: scale(1);
+    }
+    50% {
+        transform: scale(1.02);
+    }
+}
+
+.whats-included {
+    background: var(--bg-light);
+    padding: 2rem;
+    border-radius: 12px;
+}
+
+.whats-included h4 {
+    font-size: 1.3rem;
+    color: var(--secondary-color);
+    margin-bottom: 1rem;
+}
+
+.whats-included ul {
+    list-style: none;
+    padding: 0;
+}
+
+.whats-included li {
+    padding: 0.7rem 0;
+    padding-left: 2rem;
+    position: relative;
+    color: var(--text-color);
+    font-size: 1rem;
+}
+
+.whats-included li:before {
+    content: '✓';
+    position: absolute;
+    left: 0;
+    color: var(--accent-color);
+    font-weight: bold;
+    font-size: 1.3rem;
 }
 
 /* Registration Section */
@@ -345,9 +545,19 @@ body {
         font-size: 1rem;
     }
 
+    .cta-button {
+        font-size: 1.1rem;
+        padding: 0.9rem 2rem;
+    }
+
+    .cta-subtext {
+        font-size: 0.9rem;
+    }
+
     .instructor h2,
     .highlights h2,
     .why-section h2,
+    .pricing h2,
     .registration h2 {
         font-size: 2rem;
     }
@@ -355,6 +565,19 @@ body {
     .instructor-grid,
     .highlights-grid {
         grid-template-columns: 1fr;
+    }
+
+    .pricing-card {
+        padding: 2rem;
+    }
+
+    .price-container {
+        flex-direction: column;
+        gap: 1.5rem;
+    }
+
+    .current-price .amount {
+        font-size: 2.5rem;
     }
 
     .registration-form {
@@ -369,6 +592,32 @@ body {
 
     .hero-content h1 {
         font-size: 1.75rem;
+    }
+
+    .cta-button {
+        font-size: 1rem;
+        padding: 0.8rem 1.8rem;
+    }
+
+    .cta-subtext {
+        font-size: 0.85rem;
+    }
+
+    .pricing-card {
+        padding: 1.5rem;
+    }
+
+    .current-price .amount {
+        font-size: 2rem;
+    }
+
+    .duration h3 {
+        font-size: 1.5rem;
+    }
+
+    .urgency {
+        font-size: 0.9rem;
+        padding: 0.6rem 1.2rem;
     }
 
     .registration-form {
